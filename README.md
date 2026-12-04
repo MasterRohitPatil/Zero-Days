@@ -31,17 +31,17 @@ A naive fixed rule like *"flag any SKU with 7 consecutive zero-sales days"* fail
 ## Architecture
 
 ```mermaid
-flowchart LR
-    G["generate_data.py<br/>(18 mo × 800 SKUs × 25 stores)"] --> DB["SQLite + daily_panel.npz<br/>(Sales, On-Hand, Stores, Promos)"]
-    G -. "Air-gapped<br/>(eval only)" .-> GT["data/ground_truth_phantom.csv"]
-    DB --> B["baseline.py<br/>(Pre-streak 8-wk expected rate)"]
-    B --> Z["zero_streak_test.py<br/>(Adaptive N_i + Poisson + Bayes)"]
-    Z --> P["peer_check.py<br/>(Cluster stores + sibling SKUs)"]
-    P --> R["ranker.py<br/>(P(phantom) × ₹ at risk, Top 20)"]
-    R --> E["rupee_estimator.py<br/>(Annual ₹ recovered arithmetic)"]
-    R --> A["app/manager_app.py<br/>(Streamlit + Plotly Dashboard)"]
+flowchart TD
+    G["generate_data.py — 18 mo x 800 SKUs x 25 stores"] --> DB["SQLite + daily_panel.npz (Sales, On-Hand, Promos)"]
+    G -.->|Air-gapped eval only| GT["data/ground_truth_phantom.csv"]
+    DB --> B["baseline.py — Pre-streak 8-week expected rate"]
+    B --> Z["zero_streak_test.py — Per-SKU adaptive N + Poisson + Bayes"]
+    Z --> P["peer_check.py — Cluster peer stores & category siblings"]
+    P --> R["ranker.py — P(phantom) x Rupees at risk, Top-20 cap"]
+    R --> E["rupee_estimator.py — Annual Rupees recovered arithmetic"]
+    R --> A["app/manager_app.py — Streamlit + Plotly Dashboard"]
     E --> A
-    R --> EV["evaluate.py<br/>(Precision@20, Recall, Ablation)"]
+    R --> EV["evaluate.py — Precision@20, Recall & Ablation"]
     GT --> EV
     EV --> A
 ```
