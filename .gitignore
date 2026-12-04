@@ -1,0 +1,32 @@
+# Generated full datasets & local database (recreated via `python src/generate_data.py`)
+data/*.db
+data/*.db-*
+data/*.npz
+data/*.csv
+data/*.json
+
+# Keep tracked sample schemas & docs screenshots
+!data/sample/
+!data/sample/*.csv
+!data/.gitkeep
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp

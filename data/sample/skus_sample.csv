@@ -1,0 +1,16 @@
+sku_id,sku_name,category,unit_price,margin_pct,velocity_tier
+SKU-0001,Amul Full Cream Milk 1L,Dairy & Eggs,205.0,0.188,fast
+SKU-0002,Aashirvaad Whole Wheat Atta 5kg,Staples & Grains,192.0,0.266,medium
+SKU-0003,Haldiram's Aloo Bhujia 200g,Snacks & Namkeen,148.0,0.241,fast
+SKU-0004,Real Mixed Fruit Juice 1L,Beverages,197.0,0.251,fast
+SKU-0005,Dove Cream Bath Bar 100g,Personal Care,278.0,0.252,medium
+SKU-0006,Surf Excel Matic Liquid 1L,Home Care,474.0,0.253,medium
+SKU-0007,Maggi 2-Min Noodles 280g,Packaged Foods,276.0,0.345,slow
+SKU-0008,Harvest Gold Whole Wheat Bread 400g,Bakery,415.0,0.201,medium
+SKU-0009,Pampers Active Baby Pants M,Baby Care,153.0,0.208,medium
+SKU-0010,McCain French Fries 420g,Frozen & Chilled,535.0,0.21,medium
+SKU-0011,Tata Tea Gold Leaf Tea 500g,Tea & Coffee,244.0,0.265,fast
+SKU-0012,MDH Garam Masala 100g,Condiments & Spices,182.0,0.249,fast
+SKU-0013,Mother Dairy Full Cream Milk 1L,Dairy & Eggs,467.0,0.26,medium
+SKU-0014,Fortune Whole Wheat Atta 5kg,Staples & Grains,293.0,0.264,fast
+SKU-0015,Lay's Aloo Bhujia 200g,Snacks & Namkeen,112.0,0.209,medium

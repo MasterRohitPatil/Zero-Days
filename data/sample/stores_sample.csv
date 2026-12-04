@@ -1,0 +1,6 @@
+store_id,store_name,size,format,city_tier,cluster_id,store_scale
+STR-01,FreshMart Andheri West,Large,Hypermarket,Tier-1,0,1.4092
+STR-02,FreshMart Bandra,Large,Hypermarket,Tier-1,0,1.3368
+STR-03,FreshMart Powai,Large,Hypermarket,Tier-1,0,1.4275
+STR-04,FreshMart Thane,Large,Hypermarket,Tier-1,0,1.3926
+STR-05,FreshMart Vashi,Large,Hypermarket,Tier-1,0,1.2623
